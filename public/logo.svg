@@ -27,11 +27,11 @@
   
   <!-- Main text -->
   <text x="200" y="250" text-anchor="middle" 
-        font-family="Arial, sans-serif" font-size="36" font-weight="bold" 
-        fill="#333333" letter-spacing="2">LANDSHAFT.ALMATY</text>
+        font-family="Arial, sans-serif" font-size="32" font-weight="bold" 
+        fill="#333333" letter-spacing="2">АЛМАТЫ ОЗЕЛЕНЕНИЕ</text>
   
   <!-- Subtitle -->
   <text x="200" y="280" text-anchor="middle" 
-        font-family="Arial, sans-serif" font-size="18" 
+        font-family="Arial, sans-serif" font-size="16" 
         fill="#666666" letter-spacing="4">ЛАНДШАФТНЫЙ ДИЗАЙН</text>
 </svg>

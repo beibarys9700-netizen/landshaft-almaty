@@ -22,11 +22,11 @@ export function Footer() {
   return (
     <footer className="bg-primary text-text-light">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8 sm:gap-12">
           {/* Logo & Tagline */}
           <div className="space-y-4">
             <Link to="/" className="inline-block">
-              <img src="/logo.svg" alt="Landshaft Almaty" className="h-20 invert" />
+              <img src="/logo.svg" alt="Almaty Ozelenenie" className="h-20 invert" />
             </Link>
             <p className="font-heading text-lg tracking-wide">{t.footer.tagline}</p>
             <p className="text-text-muted text-sm">{t.footer.description}</p>
@@ -102,7 +102,7 @@ export function Footer() {
               <a href="#" className="text-text-muted hover:text-accent transition-colors">
                 <FacebookIcon />
               </a>
-              <a href="https://www.instagram.com/landshaft_almaty/" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent transition-colors">
+              <a href="https://www.instagram.com/almaty_ozelenenie/" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent transition-colors">
                 <InstagramIcon />
               </a>
             </div>

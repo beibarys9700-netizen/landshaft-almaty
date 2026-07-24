@@ -15,7 +15,7 @@ export function AboutSection() {
               <img
                 src="/images/projects/modern-uchastok.jpg"
                 alt={t.about.imageAlt}
-                className="w-full h-[500px] object-cover rounded-lg"
+                className="w-full h-[280px] sm:h-[400px] lg:h-[500px] object-cover rounded-lg"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary/50 to-transparent rounded-lg"></div>
             </div>

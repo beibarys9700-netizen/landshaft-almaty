@@ -57,7 +57,7 @@ function StatItem({
       }`}
       style={{ transitionDelay: `${delay}ms` }}
     >
-      <div className="font-heading text-5xl md:text-6xl text-text-light tracking-wider mb-2">
+      <div className="font-heading text-3xl sm:text-5xl md:text-6xl text-text-light tracking-wider mb-2">
         {count}{suffix}
       </div>
       <div className="text-text-muted text-sm uppercase tracking-widest">
@@ -110,7 +110,7 @@ export function Stats() {
   return (
     <section ref={ref} className="py-16 bg-primary">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 sm:gap-8">
           {stats.map((stat, index) => (
             <StatItem
               key={index}

@@ -51,7 +51,7 @@ export function Header() {
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-16 sm:h-20">
           {/* Left Nav - All links visible */}
           <div className="hidden md:flex items-center space-x-6">
             {navLinks.slice(0, 2).map((link) => (
@@ -111,14 +111,14 @@ export function Header() {
 
           {/* Logo */}
           <Link to="/" className="absolute left-1/2 transform -translate-x-1/2">
-            <img src="/logo.svg" alt="Landshaft Almaty" className="h-16" />
+            <img src="/logo.svg" alt="Almaty Ozelenenie" className="h-12 sm:h-16" />
           </Link>
 
           {/* Right Nav */}
           <div className="hidden md:flex items-center space-x-6">
             {/* Instagram Icon */}
             <a
-              href="https://www.instagram.com/landshaft_almaty/"
+              href="https://www.instagram.com/almaty_ozelenenie/"
               target="_blank"
               rel="noopener noreferrer"
               className="text-text-light hover:text-accent transition-colors"

@@ -14,7 +14,7 @@ export function InstagramSection() {
   const { t } = useI18n();
 
   const instagramImages = [
-    { src: '/images/projects/gorodniy-dom.jpg', alt: 'Горный дом' },
+    { src: '/images/projects/горный дом.png', alt: 'Горный дом' },
     { src: '/images/projects/dom-rayta.jpg', alt: 'Дом Райта' },
     { src: '/images/projects/dom-didzeya.jpg', alt: 'Дом Диджея' },
     { src: '/images/projects/tsvetushchiy-sad.jpg', alt: 'Цветущий сад' },
@@ -41,7 +41,7 @@ export function InstagramSection() {
           {instagramImages.map((image, index) => (
             <ScaleIn key={index} delay={index * 100}>
               <a
-                href="https://www.instagram.com/landshaft_almaty/"
+                href="https://www.instagram.com/almaty_ozelenenie/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="relative group overflow-hidden rounded-lg aspect-square block"
@@ -63,7 +63,7 @@ export function InstagramSection() {
         <FadeUp delay={400}>
           <div className="text-center">
             <a
-              href="https://www.instagram.com/landshaft_almaty/"
+              href="https://www.instagram.com/almaty_ozelenenie/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center space-x-2 border-2 border-text-light text-text-light px-8 py-3 rounded-full text-sm font-medium uppercase tracking-wider hover:bg-text-light hover:text-primary transition-all"

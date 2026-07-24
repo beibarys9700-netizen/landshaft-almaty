@@ -12,7 +12,7 @@ export function Hero() {
   };
 
   return (
-    <section className="relative h-screen overflow-hidden">
+    <section className="relative h-dvh overflow-hidden">
       {/* Video Background */}
       <div className="absolute inset-0">
         <video
@@ -32,27 +32,27 @@ export function Hero() {
       {/* Content */}
       <div className="relative h-full flex flex-col items-center justify-center text-center px-4">
         {/* Logo */}
-        <div className="mb-8">
-          <svg viewBox="0 0 160 100" className="w-40 h-24 text-text-light mx-auto" fill="currentColor">
+        <div className="mb-4 sm:mb-8">
+          <svg viewBox="0 0 160 100" className="w-24 h-16 sm:w-40 sm:h-24 text-text-light mx-auto" fill="currentColor">
             <path d="M80 5 L130 50 L80 30 L30 50 Z" />
             <path d="M80 30 L125 60 L80 48 L35 60 Z" />
           </svg>
         </div>
 
         {/* Title */}
-        <h1 className="font-heading text-6xl md:text-8xl lg:text-9xl text-text-light tracking-wider mb-4 whitespace-pre-line">
+        <h1 className="font-heading text-4xl sm:text-6xl md:text-8xl lg:text-9xl text-text-light tracking-wider mb-4 whitespace-pre-line">
           {t.hero.title}
         </h1>
 
         {/* Subtitle */}
-        <p className="text-text-light/80 text-lg md:text-xl tracking-wider mb-12">
+        <p className="text-text-light/80 text-lg md:text-xl tracking-wider mb-6 sm:mb-12">
           {t.hero.subtitle}
         </p>
 
         {/* CTA Button */}
         <a
           href="/contact"
-          className="border-2 border-text-light text-text-light px-8 py-4 text-sm font-medium uppercase tracking-widest hover:bg-text-light hover:text-primary transition-all duration-300"
+          className="border-2 border-text-light text-text-light px-5 py-3 sm:px-8 sm:py-4 text-sm font-medium uppercase tracking-widest hover:bg-text-light hover:text-primary transition-all duration-300"
         >
           {t.hero.cta}
         </a>

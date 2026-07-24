@@ -67,12 +67,12 @@ export function Services() {
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                   />
                   {/* Overlay on hover */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                  <div className="absolute inset-0 bg-gradient-to-t from-primary/90 via-primary/50 to-transparent opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
                     {/* Features that slide up */}
-                    <div className="absolute bottom-0 left-0 right-0 p-6 transform translate-y-full group-hover:translate-y-0 transition-transform duration-500">
+                    <div className="absolute bottom-0 left-0 right-0 p-4 sm:p-6 transform translate-y-0 md:translate-y-full md:group-hover:translate-y-0 transition-transform duration-500">
                       <ul className="space-y-2">
                         {serviceDetails[index].features.map((feature, fIndex) => (
-                          <li key={fIndex} className="flex items-center text-text-light text-sm">
+                          <li key={fIndex} className="flex items-center text-text-light text-xs sm:text-sm">
                             <div className="w-1.5 h-1.5 bg-accent rounded-full mr-3"></div>
                             {feature}
                           </li>

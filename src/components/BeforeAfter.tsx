@@ -17,7 +17,11 @@ export function BeforeAfter() {
     setSliderPosition(Math.min(100, Math.max(0, x)));
   };
 
+  const handleTouchStart = () => setIsDragging(true);
+
   const handleTouchMove = (e: React.TouchEvent<HTMLDivElement>) => {
+    e.preventDefault();
+    if (!isDragging) return;
     const rect = e.currentTarget.getBoundingClientRect();
     const x = ((e.touches[0].clientX - rect.left) / rect.width) * 100;
     setSliderPosition(Math.min(100, Math.max(0, x)));
@@ -49,10 +53,12 @@ export function BeforeAfter() {
         <FadeUp delay={200}>
           <div
             className="relative w-full max-w-4xl mx-auto h-[500px] md:h-[600px] rounded-xl overflow-hidden cursor-ew-resize select-none shadow-2xl"
+            style={{ touchAction: 'none' }}
             onMouseDown={handleMouseDown}
             onMouseUp={handleMouseUp}
             onMouseLeave={handleMouseUp}
             onMouseMove={handleMouseMove}
+            onTouchStart={handleTouchStart}
             onTouchMove={handleTouchMove}
             onTouchEnd={handleMouseUp}
           >

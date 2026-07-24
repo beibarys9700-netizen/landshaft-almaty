@@ -55,7 +55,7 @@ export function ContactSection() {
 
           {/* Form */}
           <FadeRight delay={200}>
-            <div className="bg-bg-light p-8 rounded-lg">
+            <div className="bg-bg-light p-5 sm:p-8 rounded-lg">
               <form onSubmit={handleSubmit} className="space-y-6">
                 {/* Name */}
                 <div>

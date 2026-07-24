@@ -17,7 +17,7 @@ export function Services() {
       <section className="bg-primary py-32">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <p className="text-accent text-sm uppercase tracking-widest mb-4">{t.servicesPage.roofing.subtitle}</p>
-          <h1 className="font-heading text-5xl md:text-6xl text-text-light tracking-wide mb-6">
+          <h1 className="font-heading text-3xl sm:text-5xl md:text-6xl text-text-light tracking-wide mb-6">
             {t.servicesPage.roofing.mainTitle}
           </h1>
           <p className="text-text-muted text-lg leading-relaxed max-w-3xl mx-auto">
@@ -49,9 +49,9 @@ export function Services() {
             </div>
             <div>
               <img
-                src="https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=800&q=80"
+                src="/images/services/ozelenenie.jpg"
                 alt="Landscaping"
-                className="w-full h-[400px] object-cover rounded-lg"
+                className="w-full h-[220px] sm:h-[320px] lg:h-[400px] object-cover rounded-lg"
               />
             </div>
           </div>
@@ -60,9 +60,9 @@ export function Services() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center mb-24">
             <div className="order-2 lg:order-1">
               <img
-                src="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=800&q=80"
+                src="/images/services/landshaft-dizajn.jpg"
                 alt="Landscape Design"
-                className="w-full h-[400px] object-cover rounded-lg"
+                className="w-full h-[220px] sm:h-[320px] lg:h-[400px] object-cover rounded-lg"
               />
             </div>
             <div className="order-1 lg:order-2">
@@ -99,9 +99,9 @@ export function Services() {
             </div>
             <div>
               <img
-                src="https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=800&q=80"
+                src="/images/services/blagoustrojstvo.jpg"
                 alt="Beautification"
-                className="w-full h-[400px] object-cover rounded-lg"
+                className="w-full h-[220px] sm:h-[320px] lg:h-[400px] object-cover rounded-lg"
               />
             </div>
           </div>

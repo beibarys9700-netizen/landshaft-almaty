@@ -146,8 +146,8 @@ export const translations: Record<Language, Translations> = {
       cta: 'Заказать оценку',
     },
     hero: {
-      title: 'Ландшафт\nАлматы',
-      subtitle: 'Ландшафтный дизайн • Озеленение • Благоустройство',
+      title: 'Алматы\nОзеленение',
+      subtitle: 'Ландшафтный дизайн • Автополив • Газоны • Озеленение',
       cta: 'Бесплатная консультация',
       scroll: 'Листайте вниз',
     },
@@ -157,17 +157,17 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           title: 'Ландшафтный дизайн',
-          description: 'Проектирование и создание уникальных ландшафтных решений для вашего участка с учётом всех особенностей местности.',
+          description: 'Проектирование и создание уникальных ландшафтных решений для вашего участка — сады без переделок и разочарований.',
           link: 'Подробнее',
         },
         {
-          title: 'Озеленение',
-          description: 'Подбор, посадка и уход за растениями, деревьями и кустарниками для создания живописного сада.',
+          title: 'Автоматический полив Hunter',
+          description: 'Системы автоматического полива Hunter под ключ — надёжный полив вашего участка без лишних хлопот.',
           link: 'Подробнее',
         },
         {
-          title: 'Благоустройство',
-          description: 'Мощение дорожек, установка заборов, создание зон отдыха и других элементов инфраструктуры участка.',
+          title: 'Озеленение и газоны',
+          description: 'Рулонный и посевной газон, хвойные, кустарники, крупномеры — полное озеленение участков под ключ.',
           link: 'Подробнее',
         },
       ],
@@ -175,36 +175,36 @@ export const translations: Record<Language, Translations> = {
     about: {
       sectionLabel: 'Узнайте о нас',
       title: 'Почему выбирают нас',
-      description: 'Более 10 лет опыта в создании уникальных ландшафтных решений для частных домов и коммерческих объектов в Алматы и пригороде.',
+      description: 'Мы создаём сады без переделок и разочарований. Проект → посадка → уход. Автополив, газон, крупномеры — всё под ключ в Алматы.',
       features: [
         {
-          title: 'Честная коммуникация',
-          description: 'Без сюрпризов. Без скрытых цен. Мы предоставляем прозрачные сметы и подробные планы работ.',
+          title: 'Проект → посадка → уход',
+          description: 'Полный цикл работ от проектирования до посадки и дальнейшего ухода за вашим участком.',
         },
         {
-          title: 'Быстрая и надёжная работа',
-          description: 'Мы приезжаем вовремя и завершаем проекты в срок без снижения качества.',
+          title: 'Автополив Hunter под ключ',
+          description: 'Профессиональный монтаж систем автоматического полива Hunter — ваш сад всегда в порядке.',
         },
         {
-          title: 'Внимание к деталям',
-          description: 'Чистые объекты, уважительные бригады и внимание к каждой детали — потому что ваш участок заслуживает лучшего.',
+          title: 'Мульча, камень, отсыпка',
+          description: 'Декоративные элементы — мульча, декоративный камень и отсыпка для завершённого вида вашего участка.',
         },
       ],
       imageAlt: 'Наша работа',
     },
     whyUs: {
       sectionLabel: 'Почему мы',
-      title: 'Почему владельцы домов выбирают Ландшафт Алматы',
+      title: 'Почему владельцы участков выбирают Алматы Озеленение',
       reasons: [
         {
           number: '01',
-          title: 'Профессиональное качество',
-          description: 'Каждый проект выполняется с вниманием к деталям, с использованием только качественных материалов и проверенных технологий.',
+          title: 'Сады без переделок',
+          description: 'Мы создаём ландшафты, которые не нужно переделывать. Профессиональный подход с первого раза.',
         },
         {
           number: '02',
-          title: 'Бесплатные консультации',
-          description: 'Бесплатные оценки участка для определения объёма работ. Без давления, без обязательств.',
+          title: 'Полный спектр услуг',
+          description: 'Ландшафтный дизайн, автополив Hunter, газоны, хвойные, кустарники, крупномеры, мульча и благоустройство.',
         },
         {
           number: '03',
@@ -227,15 +227,15 @@ export const translations: Record<Language, Translations> = {
     },
     testimonials: {
       sectionLabel: 'Отзывы клиентов',
-      title: 'Нам доверяют владельцы домов',
+      title: 'Нам доверяют владельцы участков',
       items: [
         {
-          text: 'Компания Ландшафт Алматы сделали потрясающую работу с нашим участком. Результат превзошёл все ожидания!',
+          text: 'Компания Алматы Озеленение сделали потрясающую работу с нашим участком. Результат превзошёл все ожидания!',
           author: 'Анна К.',
           source: 'Google Отзыв',
         },
         {
-          text: 'Профессиональный подход и внимание к каждой детали. Рекомендую всем, кто хочет получить идеальный ландшафт.',
+          text: 'Профессиональный подход и внимание к каждой детали. Рекомендую всем, кто хочет идеальный ландшафт.',
           author: 'Дмитрий М.',
           source: 'Google Отзыв',
         },
@@ -250,7 +250,7 @@ export const translations: Record<Language, Translations> = {
     instagram: {
       sectionLabel: 'Следите за нами',
       title: 'Смотрите наши работы',
-      description: 'Подписывайтесь на наш Instagram для Behind-the-scenes и последних проектов.',
+      description: 'Подписывайтесь на наш Instagram для последних проектов и закулисья.',
       follow: 'Подписаться',
     },
     faq: {
@@ -283,7 +283,7 @@ export const translations: Record<Language, Translations> = {
       sectionLabel: 'Свяжитесь с нами',
       title: 'Готовы преобразить ваш участок?',
       description: 'Свяжитесь с нами для бесплатной консультации. Мы ответим на все вопросы и поможем спроектовать идеальный ландшафт.',
-      phone: '+7 (777) 123-45-67',
+      phone: '8 771 444 10 95',
       form: {
         name: 'Ваше имя',
         namePlaceholder: 'Иван Иванов',
@@ -299,26 +299,26 @@ export const translations: Record<Language, Translations> = {
       },
     },
     footer: {
-      tagline: 'Создаём природу. Строим комфорт.',
-      description: 'Ландшафтный дизайн и благоустройство в Алматы и пригороде',
+      tagline: 'Сады без переделок и разочарований.',
+      description: 'Ландшафтный дизайн, автополив Hunter, газоны и озеленение в Алматы',
       quickLinks: 'Быстрые ссылки',
       services: 'Услуги',
       contact: 'Контакты',
       address: 'г. Алматы, Казахстан',
-      phone: '+7 (777) 123-45-67',
-      email: 'info@landshaftalmaty.kz',
-      copyright: '© 2024 Ландшафт Алматы. Все права защищены.',
+      phone: '8 771 444 10 95',
+      email: 'info@almaty-ozelenenie.kz',
+      copyright: '© 2024 Алматы Озеленение. Все права защищены.',
     },
     aboutPage: {
       title: 'О компании',
-      subtitle: 'О компании Ландшафт Алматы. Создаём красивые и функциональные пространства для жизни и отдыха.',
+      subtitle: 'Алматы Озеленение — ландшафтный дизайн, автоматический полив Hunter, газоны и озеленение участков под ключ в Алматы.',
       whoAreWe: 'Кто мы?',
       mainTitle: 'Надёжный партнёр по ландшафтному дизайну в Алматы',
       paragraphs: [
-        'Компания Ландшафт Алматы — это алматинская компания по ландшафтному дизайну и благоустройству, которая гордится обслуживанием как частных, так и коммерческих клиентов по всему региону.',
-        'Мы специализируемся на создании уникальных ландшафтных решений,delivering надёжные решения, которые защищают, восстанавливают и украшают участки всех размеров.',
-        'Для домовладельцев мы сосредоточены на защите ваших вложений и улучшении внешнего вида участка. Для владельцев бизнеса и управляющих недвижимостью мы обеспечиваем надёжный и эффективный сервис.',
-        'В компании Ландшафт Алматы честность, внимание к деталям и качество работы с первого раза — это не просто обещания, а наш стандарт.',
+        'Алматы Озеленение — это компания по ландшафтному дизайну и благоустройству, которая создаёт сады без переделок и разочарований.',
+        'Мы специализируемся на ландшафтном дизайне, системах автоматического полива Hunter, рулонных и посевных газонах, хвойных, кустарниках, крупномерах, мульче и декоративном камне.',
+        'Для домовладельцев мы сосредоточены на создании идеального ландшафта с первого раза. Для владельцев бизнеса — надёжный и эффективный сервис.',
+        'Проект → посадка → уход. Честность, внимание к деталям и качество работы — это не просто обещания, а наш стандарт.',
       ],
     },
     financingPage: {
@@ -351,7 +351,7 @@ export const translations: Record<Language, Translations> = {
         title: 'Услуги',
         subtitle: 'Наши услуги',
         mainTitle: 'Ландшафтный дизайн',
-        mainDescription: 'От комплексного озеленения до профессионального благоустройства — Ландшафт Алматы создаёт решения для вашего участка, которые прослужат десятилетия.',
+        mainDescription: 'От ландшафтного дизайна до автоматического полива Hunter и благоустройства — Алматы Озеленение создаёт решения для вашего участка, которые прослужат десятилетия.',
         repairTitle: 'Озеленение',
         repairDescription: 'Когда вашему участку нужно обновление — подбор растений, посадка деревьев, создание газонов — профессиональное озеленение может преобразить ваш участок быстро и эффективно.',
         repairBullets: [
@@ -372,8 +372,8 @@ export const translations: Record<Language, Translations> = {
       cta: 'Тегін бағалау',
     },
     hero: {
-      title: 'Ландшафт\nАлматы',
-      subtitle: 'Ландшафттық дизайн • Көгалдандыру • Аумақты безендіру',
+      title: 'Алматы\nОзеленение',
+      subtitle: 'Ландшафттық дизайн • Автополив • Шөптер • Көгалдандыру',
       cta: 'Тегін кеңес',
       scroll: 'Төмен айналдырыңыз',
     },
@@ -383,17 +383,17 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           title: 'Ландшафттық дизайн',
-          description: 'Жер учаскесінің барлық ерекшеліктерін ескере отырып, бірегей ландшафттық шешімдерді жобалау және жасау.',
+          description: 'Сіздің учаскеңіз үшін бірегей ландшафттық шешімдерді жобалау және жасау — қайта құрусыз және көңілсіздіксіз бақшалар.',
           link: 'Толығырақ',
         },
         {
-          title: 'Көгалдандыру',
-          description: 'Өсімдіктер, ағаштар мен бұталарды таңдау, отырғызу және күтім жасау арқылы көркем баға жасау.',
+          title: 'Hunter автоматты полив',
+          description: 'Hunter автоматты полив жүйелерін толық орнату — артық еңбексіз сіздің учаскеңіздің сенімді поливі.',
           link: 'Толығырақ',
         },
         {
-          title: 'Аумақты безендіру',
-          description: 'Жолдарды төсеу, қоршаулар орнату, демалыс аймақтарын жасау және басқа инфрақұрылым элементтері.',
+          title: 'Көгалдандыру және шөптер',
+          description: 'Рулонды және себілген шөптер, қарағайлар, бұталар, ірі ағаштар — толық көгалдандыру.',
           link: 'Толығырақ',
         },
       ],
@@ -401,36 +401,36 @@ export const translations: Record<Language, Translations> = {
     about: {
       sectionLabel: 'Біз туралы',
       title: 'Неліктен бізді таңдайды',
-      description: 'Алматы қаласы мен шаһарындағы жеке үйлер мен коммерциялық нысандар үшін бірегей ландшафттық шешімдер жасауда 10 жылдан астам тәжірибе.',
+      description: 'Біз қайта құрусыз және көңілсіздіксіз бақшалар жасаймыз. Жоба → отырғызу → күтім. Автополив, шөптер, ірі ағаштар — Алматыда толық.',
       features: [
         {
-          title: 'Адал қарым-қатынас',
-          description: 'Тосынсыйларсыз. Жасырын бағаларсыз. Біз мөлдір есептер мен егжей-тегжейлі жұмыс жоспарларын ұсынамыз.',
+          title: 'Жоба → отырғызу → күтім',
+          description: 'Жобалаудан отырғызуға және одан әрі күтім жасауға дейінгі толық жұмыс циклі.',
         },
         {
-          title: 'Жылдам және сенімді жұмыс',
-          description: 'Біз уақытында келеміз және сапаны төмендетпей, мерзімінде жобаларды аяқтаймыз.',
+          title: 'Hunter автополиві толық',
+          description: 'Hunter автоматты полив жүйелерін кәсіби орнату — сіздің бақшаңыз әрдайым тәртіпті.',
         },
         {
-          title: 'Мән-жайға назар аудару',
-          description: 'Таза нысандар, құрметті бригадалар және әрбір мән-жайға назар — өйткені сіздің жер учаскеңіз жақсыға лайық.',
+          title: 'Мульча, тас, құм',
+          description: 'Сіздің ускеңіздің аяқталған көрінісі үшін декоративті элементтер — мульча, декоративті тас және құм.',
         },
       ],
       imageAlt: 'Біздің жұмысымыз',
     },
     whyUs: {
       sectionLabel: 'Неліктен біз',
-      title: 'Неліктен үй иелері Ландшафт Алматы-ны таңдайды',
+      title: 'Неліктен учаске иелері Алматы Озеленение-ды таңдайды',
       reasons: [
         {
           number: '01',
-          title: 'Кәсіби сапа',
-          description: 'Әрбір жоба мән-жайға назар аудара отырып, тек сапалы материалдар мен дәлелденеген технологияларды қолдана отырып орындалады.',
+          title: 'Қайта құрусыз бақшалар',
+          description: 'Біз қайта құруды қажет етпейтін ландшафттар жасаймыз. Бірінші реттен кәсіби тәсіл.',
         },
         {
           number: '02',
-          title: 'Тегін кеңестер',
-          description: 'Жұмыс көлемін анықтау үшін тегін жер учаскесін бағалау. Қысымсыз, міндетсіз.',
+          title: 'Толық қызмет спектрі',
+          description: 'Ландшафттық дизайн, Hunter автополиві, шөптер, қарағайлар, бұталар, ірі ағаштар, мульча және безендіру.',
         },
         {
           number: '03',
@@ -453,10 +453,10 @@ export const translations: Record<Language, Translations> = {
     },
     testimonials: {
       sectionLabel: 'Клиенттер пікірлері',
-      title: 'Бізге үй иелері сенеді',
+      title: 'Бізге учаске иелері сенеді',
       items: [
         {
-          text: 'Ландшафт Алматы компаниясы біздің учаскемізбен керемет жұмыс жасады. Нәтиже барлық күтуден асып түсті!',
+          text: 'Алматы Озеленение компаниясы біздің учаскемізбен керемет жұмыс жасады. Нәтиже барлық күтуден асып түсті!',
           author: 'Анна К.',
           source: 'Google Пікір',
         },
@@ -476,7 +476,7 @@ export const translations: Record<Language, Translations> = {
     instagram: {
       sectionLabel: 'Бізді бақылаңыз',
       title: 'Жұмыстарымызды көріңіз',
-      description: 'Соңғы жобаларымыз бен артқы көріністеріміз үшін Instagram-да жазылыңыз.',
+      description: 'Соңғы жобаларымыз үшін Instagram-да жазылыңыз.',
       follow: 'Жазылу',
     },
     faq: {
@@ -509,7 +509,7 @@ export const translations: Record<Language, Translations> = {
       sectionLabel: 'Бізбен байланысыңыз',
       title: 'Жер учаскеңізді өзгертуге дайынсыз ба?',
       description: 'Тегін кеңес алу үшін бізбен байланысыңыз. Біз барлық сұрақтарға жауап беріп, мінсіз ландшафт жобалауға көмектесеміз.',
-      phone: '+7 (777) 123-45-67',
+      phone: '8 771 444 10 95',
       form: {
         name: 'Сіздің атыңыз',
         namePlaceholder: 'Иван Иванов',
@@ -525,26 +525,26 @@ export const translations: Record<Language, Translations> = {
       },
     },
     footer: {
-      tagline: 'Табиғат жасаймыз. Қолайлылық құрамыз.',
-      description: 'Алматы қаласы мен шаһарында ландшафттық дизайн және аумақты безендіру',
+      tagline: 'Қайта құрусыз және көңілсіздіксіз бақшалар.',
+      description: 'Ландшафттық дизайн, Hunter автополиві, шөптер және көгалдандыру Алматыда',
       quickLinks: 'Жылдам сілтемелер',
       services: 'Қызметтер',
       contact: 'Байланыс',
       address: 'Алматы қ., Қазақстан',
-      phone: '+7 (777) 123-45-67',
-      email: 'info@landshaftalmaty.kz',
-      copyright: '© 2024 Ландшафт Алматы. Барлық құқықтар қорғалған.',
+      phone: '8 771 444 10 95',
+      email: 'info@almaty-ozelenenie.kz',
+      copyright: '© 2024 Алматы Озеленение. Барлық құқықтар қорғалған.',
     },
     aboutPage: {
       title: 'Компания туралы',
-      subtitle: 'Ландшафт Алматы компаниясы туралы. Өмір және демалыс үшін әдемі және функционалды кеңістіктер жасаймыз.',
+      subtitle: 'Алматы Озеленение — Алматыда ландшафттық дизайн, Hunter автополиві, шөптер және толық көгалдандыру.',
       whoAreWe: 'Біз кімбіз?',
       mainTitle: 'Алматыдағы ландшафттық дизайн бойынша сенімді серіктес',
       paragraphs: [
-        'Ландшафт Алматы компаниясы — бұл Алматы қаласы мен аймағындағы жеке және коммерциялық клиенттерге қызмет көрсететін ландшафттық дизайн компаниясы.',
-        'Біз барлық өлшемдегі учаскелерді қорғайтын, қалпына келтіретін және әдеміленетін сенімді шешімдер жасауда маманданғанбыз.',
-        'Үй иелері үшін біз сіздің инвестицияларыңызды қорғауға және учаскеңіздің сыртқы түрін жақсартуға назар аударамыз.',
-        'Ландшафт Алматы компаниясында адалдық, мән-жайға назар аудару және бірінші ретте сапалы жұмыс — бұл тек уәделер емес, біздің стандартымыз.',
+        'Алматы Озеленение — бұл қайта құрусыз және көңілсіздіксіз бақшалар жасайтын ландшафттық дизайн компаниясы.',
+        'Біз ландшафттық дизайн, Hunter автоматты полив жүйелері, рулонды және себілген шөптер, қарағайлар, бұталар, ірі ағаштар, мульча және декоративті таста маманданғанбыз.',
+        'Үй иелері үшін біз бірінші реттен мінсіз ландшафт жасауға назар аударамыз.',
+        'Жоба → отырғызу → күтім. Адалдық, мән-жайға назар аудару және сапалы жұмыс — бұл тек уәделер емес, біздің стандартымыз.',
       ],
     },
     financingPage: {
@@ -577,7 +577,7 @@ export const translations: Record<Language, Translations> = {
         title: 'Қызметтер',
         subtitle: 'Біздің қызметтер',
         mainTitle: 'Ландшафттық дизайн',
-        mainDescription: 'Кешенді көгалдандырудан кәсіби безендіруге дейін — Ландшафт Алматы сіздің учаскеңіз үшін он жылдар бойы қызмет ететін шешімдер жасайды.',
+        mainDescription: 'Ландшафттық дизайнерден Hunter автоматты поливіне және безендіруге дейін — Алматы Озеленение сіздің учаскеңіз үшін он жылдар бойы қызмет ететін шешімдер жасайды.',
         repairTitle: 'Көгалдандыру',
         repairDescription: 'Сіздің учаскеңізге жаңарту қажет болғанда — өсімдіктерді таңдау, ағаштарды отырғыzu, шөптер жасау — кәсіби көгалдандыру учаскеңізді тез және тиімді түрде өзгерте алады.',
         repairBullets: [
@@ -598,8 +598,8 @@ export const translations: Record<Language, Translations> = {
       cta: 'Free Inspection',
     },
     hero: {
-      title: 'Landscape\nAlmaty',
-      subtitle: 'Landscape Design • Landscaping • Beautification',
+      title: 'Almaty\nOzelenenie',
+      subtitle: 'Landscape Design • Irrigation • Lawns • Landscaping',
       cta: 'Free Consultation',
       scroll: 'Scroll Down',
     },
@@ -609,17 +609,17 @@ export const translations: Record<Language, Translations> = {
       items: [
         {
           title: 'Landscape Design',
-          description: 'Designing and creating unique landscape solutions for your property considering all terrain features.',
+          description: 'Designing and creating unique landscape solutions for your property — gardens without rework and disappointment.',
           link: 'Learn More',
         },
         {
-          title: 'Landscaping',
-          description: 'Selection, planting and care of plants, trees and shrubs to create a picturesque garden.',
+          title: 'Hunter Automatic Irrigation',
+          description: 'Turnkey Hunter automatic irrigation systems — reliable watering for your property without extra hassle.',
           link: 'Learn More',
         },
         {
-          title: 'Beautification',
-          description: 'Paving paths, installing fences, creating recreation areas and other site infrastructure elements.',
+          title: 'Landscaping & Lawns',
+          description: 'Rolling and seeded lawns, conifers, shrubs, large trees — complete property greening.',
           link: 'Learn More',
         },
       ],
@@ -627,41 +627,41 @@ export const translations: Record<Language, Translations> = {
     about: {
       sectionLabel: 'About Us',
       title: 'Why Choose Us',
-      description: 'Over 10 years of experience in creating unique landscape solutions for private homes and commercial properties in Almaty and suburbs.',
+      description: 'We create gardens without rework and disappointment. Project → planting → care. Irrigation, lawns, large trees — turnkey in Almaty.',
       features: [
         {
-          title: 'Honest Communication',
-          description: 'No surprises. No hidden costs. We provide clear estimates and detailed scopes of work.',
+          title: 'Project → Planting → Care',
+          description: 'Full cycle of work from design to planting and further care for your property.',
         },
         {
-          title: 'Fast & Reliable Service',
-          description: 'We show up when we say we will and complete projects efficiently without cutting corners.',
+          title: 'Hunter Irrigation Turnkey',
+          description: 'Professional installation of Hunter automatic irrigation systems — your garden always in order.',
         },
         {
-          title: 'Attention to Detail',
-          description: 'Clean job sites, respectful crews, and attention to detail — because your property deserves the best.',
+          title: 'Mulch, Stone, Backfill',
+          description: 'Decorative elements — mulch, decorative stone and backfill for a finished look of your property.',
         },
       ],
       imageAlt: 'Our Work',
     },
     whyUs: {
       sectionLabel: 'Why Us',
-      title: 'Why Homeowners Choose Landscape Almaty',
+      title: 'Why Property Owners Choose Almaty Ozelenenie',
       reasons: [
         {
           number: '01',
-          title: 'Professional Quality',
-          description: 'Every project is completed with precision, using only premium materials and proven techniques that stand the test of time.',
+          title: 'Gardens Without Rework',
+          description: 'We create landscapes that don\'t need to be redone. Professional approach from the first time.',
         },
         {
           number: '02',
-          title: 'Free Inspections',
-          description: 'Complimentary property assessments to identify issues before they become costly problems. No pressure, no obligation.',
+          title: 'Full Service Range',
+          description: 'Landscape design, Hunter irrigation, lawns, conifers, shrubs, large trees, mulch and beautification.',
         },
         {
           number: '03',
           title: 'Local Expertise',
-          description: 'Born and raised in Almaty. We understand the climate, soils, and what your property needs to stay beautiful year-round.',
+          description: 'We know the climate and soil features of Almaty. We understand which plants suit your property.',
         },
       ],
     },
@@ -679,10 +679,10 @@ export const translations: Record<Language, Translations> = {
     },
     testimonials: {
       sectionLabel: 'Client Reviews',
-      title: 'Trusted by Almaty Homeowners',
+      title: 'Trusted by Property Owners',
       items: [
         {
-          text: 'Landscape Almaty did an amazing job with our property. The result exceeded all expectations!',
+          text: 'Almaty Ozelenenie did an amazing job with our property. The result exceeded all expectations!',
           author: 'Anna K.',
           source: 'Google Review',
         },
@@ -702,7 +702,7 @@ export const translations: Record<Language, Translations> = {
     instagram: {
       sectionLabel: 'Follow Us',
       title: 'See Us in Action',
-      description: 'Follow along on social media for behind-the-scenes looks at our latest projects.',
+      description: 'Follow along on Instagram for our latest projects.',
       follow: 'Follow',
     },
     faq: {
@@ -735,7 +735,7 @@ export const translations: Record<Language, Translations> = {
       sectionLabel: 'Contact Us',
       title: 'Ready to Transform Your Property?',
       description: 'Contact us for a free consultation. We will answer all questions and help you design the perfect landscape.',
-      phone: '+7 (777) 123-45-67',
+      phone: '8 771 444 10 95',
       form: {
         name: 'Your Name',
         namePlaceholder: 'John Doe',
@@ -751,26 +751,26 @@ export const translations: Record<Language, Translations> = {
       },
     },
     footer: {
-      tagline: 'Creating Nature. Building Comfort.',
-      description: 'Landscape design and beautification in Almaty and suburbs',
+      tagline: 'Gardens without rework and disappointment.',
+      description: 'Landscape design, Hunter irrigation, lawns and landscaping in Almaty',
       quickLinks: 'Quick Links',
       services: 'Services',
       contact: 'Contact',
       address: 'Almaty, Kazakhstan',
-      phone: '+7 (777) 123-45-67',
-      email: 'info@landshaftalmaty.kz',
-      copyright: '© 2024 Landscape Almaty. All rights reserved.',
+      phone: '8 771 444 10 95',
+      email: 'info@almaty-ozelenenie.kz',
+      copyright: '© 2024 Almaty Ozelenenie. All rights reserved.',
     },
     aboutPage: {
       title: 'About Us',
-      subtitle: 'About Landscape Almaty. We create beautiful and functional spaces for living and recreation.',
+      subtitle: 'Almaty Ozelenenie — landscape design, Hunter automatic irrigation, lawns and turnkey property greening in Almaty.',
       whoAreWe: 'Who Are We?',
       mainTitle: 'Your Trusted Landscape Design Partner in Almaty',
       paragraphs: [
-        'Landscape Almaty is an Almaty-based landscape design company proudly serving both residential and commercial clients throughout the region.',
-        'We specialize in creating unique landscape solutions, delivering reliable solutions that protect, restore, and enhance properties of all sizes.',
-        'For homeowners, we focus on protecting your investment and improving curb appeal. For business owners and property managers, we provide reliable, efficient service.',
-        'At Landscape Almaty, integrity, attention to detail, and doing the job right the first time aren\'t just promises — they\'re our standard.',
+        'Almaty Ozelenenie is a landscape design company that creates gardens without rework and disappointment.',
+        'We specialize in landscape design, Hunter automatic irrigation systems, rolling and seeded lawns, conifers, shrubs, large trees, mulch and decorative stone.',
+        'For homeowners, we focus on creating the perfect landscape from the first time. For business owners — reliable and efficient service.',
+        'Project → planting → care. Integrity, attention to detail and quality work — these aren\'t just promises, they\'re our standard.',
       ],
     },
     financingPage: {
@@ -803,7 +803,7 @@ export const translations: Record<Language, Translations> = {
         title: 'Services',
         subtitle: 'Our Services',
         mainTitle: 'Landscape Design Services',
-        mainDescription: 'From comprehensive landscaping to professional beautification — Landscape Almaty delivers solutions built to protect your property for decades.',
+        mainDescription: 'From landscape design to Hunter irrigation and beautification — Almaty Ozelenenie delivers solutions built to protect your property for decades.',
         repairTitle: 'Landscaping',
         repairDescription: 'When your property needs an update — plant selection, tree planting, lawn creation — professional landscaping can transform your property quickly and effectively.',
         repairBullets: [

@@ -6,12 +6,12 @@ export function Portfolio() {
   const [selectedFilter, setSelectedFilter] = useState('all');
 
   const projectImages = [
-    { src: 'https://images.unsplash.com/photo-1585320806297-9794b3e4eeae?w=600&q=80', category: 'design', title: 'Горный дом', year: '2024' },
-    { src: 'https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=600&q=80', category: 'landscaping', title: 'Дом Райта', year: '2023' },
-    { src: 'https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=600&q=80', category: 'beautification', title: 'Дом Диджея', year: '2023' },
-    { src: 'https://images.unsplash.com/photo-1588880331179-bc9b93a8cb5e?w=600&q=80', category: 'design', title: 'Современная усадьба', year: '2024' },
-    { src: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80', category: 'landscaping', title: 'Сад камней', year: '2023' },
-    { src: 'https://images.unsplash.com/photo-1542718610-a1d656d1884c?w=600&q=80', category: 'beautification', title: 'Терраса с видом', year: '2024' },
+    { src: '/images/projects/горный дом.png', category: 'design', title: 'Горный дом', year: '2024' },
+    { src: '/images/projects/dom-rayta.jpg', category: 'landscaping', title: 'Дом Райта', year: '2023' },
+    { src: '/images/projects/dom-didzeya.jpg', category: 'beautification', title: 'Дом Диджея', year: '2023' },
+    { src: '/images/projects/modern-uchastok.jpg', category: 'design', title: 'Современный участок', year: '2024' },
+    { src: '/images/projects/сад камней.png', category: 'landscaping', title: 'Сад камней', year: '2024' },
+    { src: '/images/projects/добрыня.png', category: 'design', title: 'Добрыня', year: '2024' },
   ];
 
   const filters = [
@@ -30,7 +30,7 @@ export function Portfolio() {
       {/* Hero Section */}
       <section className="bg-primary py-32">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="font-heading text-5xl md:text-6xl text-text-light tracking-wide mb-6 uppercase">
+          <h1 className="font-heading text-3xl sm:text-5xl md:text-6xl text-text-light tracking-wide mb-6 uppercase">
             {t.projects.title}
           </h1>
           <p className="text-text-muted text-lg leading-relaxed">
