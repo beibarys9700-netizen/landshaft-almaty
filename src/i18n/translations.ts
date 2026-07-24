@@ -307,7 +307,7 @@ export const translations: Record<Language, Translations> = {
       address: 'г. Алматы, Казахстан',
       phone: '8 771 444 10 95',
       email: 'info@almaty-ozelenenie.kz',
-      copyright: '© 2024 Алматы Озеленение. Все права защищены.',
+      copyright: '© 2025 Алматы Озеленение. Все права защищены.',
     },
     aboutPage: {
       title: 'О компании',
@@ -533,7 +533,7 @@ export const translations: Record<Language, Translations> = {
       address: 'Алматы қ., Қазақстан',
       phone: '8 771 444 10 95',
       email: 'info@almaty-ozelenenie.kz',
-      copyright: '© 2024 Алматы Озеленение. Барлық құқықтар қорғалған.',
+      copyright: '© 2025 Алматы Озеленение. Барлық құқықтар қорғалған.',
     },
     aboutPage: {
       title: 'Компания туралы',
@@ -759,7 +759,7 @@ export const translations: Record<Language, Translations> = {
       address: 'Almaty, Kazakhstan',
       phone: '8 771 444 10 95',
       email: 'info@almaty-ozelenenie.kz',
-      copyright: '© 2024 Almaty Ozelenenie. All rights reserved.',
+      copyright: '© 2025 Almaty Ozelenenie. All rights reserved.',
     },
     aboutPage: {
       title: 'About Us',

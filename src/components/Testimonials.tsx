@@ -1,4 +1,5 @@
-import { Star, ExternalLink } from 'lucide-react';
+import { Star } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import { useI18n } from '../i18n/I18nContext';
 import { FadeUp } from './ScrollAnimation';
 
@@ -48,13 +49,12 @@ export function Testimonials() {
         {/* CTA */}
         <FadeUp delay={450}>
           <div className="text-center mt-12">
-            <a
-              href="#"
+            <Link
+              to="/contact"
               className="inline-flex items-center space-x-2 border-2 border-primary text-primary px-8 py-3 rounded-full text-sm font-medium uppercase tracking-wider hover:bg-primary hover:text-text-light transition-all"
             >
               <span>{t.testimonials.cta}</span>
-              <ExternalLink className="w-4 h-4" />
-            </a>
+            </Link>
           </div>
         </FadeUp>
       </div>

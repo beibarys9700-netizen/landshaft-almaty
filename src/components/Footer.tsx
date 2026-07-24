@@ -2,12 +2,6 @@ import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail } from 'lucide-react';
 import { useI18n } from '../i18n/I18nContext';
 
-const FacebookIcon = () => (
-  <svg className="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
-    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
-  </svg>
-);
-
 const InstagramIcon = () => (
   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" strokeWidth={2}>
     <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
@@ -99,9 +93,6 @@ export function Footer() {
               </li>
             </ul>
             <div className="flex space-x-4 mt-4">
-              <a href="#" className="text-text-muted hover:text-accent transition-colors">
-                <FacebookIcon />
-              </a>
               <a href="https://www.instagram.com/almaty_ozelenenie/" target="_blank" rel="noopener noreferrer" className="text-text-muted hover:text-accent transition-colors">
                 <InstagramIcon />
               </a>

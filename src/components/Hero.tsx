@@ -21,7 +21,6 @@ export function Hero() {
           loop
           playsInline
           className="w-full h-full object-cover"
-          poster="https://images.unsplash.com/photo-1558618666-fcd25c85f82e?w=1920&q=80"
         >
           <source src="/video.mp4" type="video/mp4" />
         </video>

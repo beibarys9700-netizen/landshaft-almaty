@@ -15,7 +15,11 @@ export function ContactSection() {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    console.log('Form submitted:', formData);
+    const subject = encodeURIComponent(`Заявка с сайта: ${formData.service || 'Консультация'}`);
+    const body = encodeURIComponent(
+      `Имя: ${formData.name}\nТелефон: ${formData.phone}\nEmail: ${formData.email}\nУслуга: ${formData.service}\n\nСообщение:\n${formData.message}`
+    );
+    window.open(`mailto:info@almaty-ozelenenie.kz?subject=${subject}&body=${body}`, '_blank');
   };
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {
