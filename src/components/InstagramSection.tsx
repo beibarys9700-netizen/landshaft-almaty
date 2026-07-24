@@ -14,10 +14,10 @@ export function InstagramSection() {
   const { t } = useI18n();
 
   const instagramImages = [
-    { src: '/images/projects/горный дом.png', alt: 'Горный дом' },
-    { src: '/images/projects/dom-rayta.jpg', alt: 'Дом Райта' },
-    { src: '/images/projects/dom-didzeya.jpg', alt: 'Дом Диджея' },
-    { src: '/images/projects/tsvetushchiy-sad.jpg', alt: 'Цветущий сад' },
+    { src: '/images/projects/двор-с-гацоном.png', alt: 'Двор с газоном' },
+    { src: '/images/projects/топиарные-кустарники.png', alt: 'Топиарные кустарники' },
+    { src: '/images/projects/сад-с-дорожкой.png', alt: 'Сад с дорожкой' },
+    { src: '/images/projects/розы-и-лаванда.png', alt: 'Розы и лаванда' },
   ];
 
   return (

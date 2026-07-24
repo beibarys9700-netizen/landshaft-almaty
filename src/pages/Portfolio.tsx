@@ -6,12 +6,13 @@ export function Portfolio() {
   const [selectedFilter, setSelectedFilter] = useState('all');
 
   const projectImages = [
-    { src: '/images/projects/горный дом.png', category: 'design', title: 'Горный дом', year: '2024' },
-    { src: '/images/projects/dom-rayta.jpg', category: 'landscaping', title: 'Дом Райта', year: '2023' },
-    { src: '/images/projects/dom-didzeya.jpg', category: 'beautification', title: 'Дом Диджея', year: '2023' },
-    { src: '/images/projects/modern-uchastok.jpg', category: 'design', title: 'Современный участок', year: '2024' },
-    { src: '/images/projects/сад камней.png', category: 'landscaping', title: 'Сад камней', year: '2024' },
-    { src: '/images/projects/добрыня.png', category: 'design', title: 'Добрыня', year: '2024' },
+    { src: '/images/projects/двор-с-гацоном.png', category: 'design', title: 'Двор с газоном', year: '2024' },
+    { src: '/images/projects/топиарные-кустарники.png', category: 'landscaping', title: 'Топиарные кустарники', year: '2024' },
+    { src: '/images/projects/сад-с-дорожкой.png', category: 'beautification', title: 'Сад с дорожкой', year: '2024' },
+    { src: '/images/projects/двор-с-бассейном.png', category: 'design', title: 'Двор с бассейном', year: '2024' },
+    { src: '/images/projects/дорожка-через-газон.png', category: 'landscaping', title: 'Дорожка через газон', year: '2024' },
+    { src: '/images/projects/розы-и-лаванда.png', category: 'landscaping', title: 'Розы и лаванда', year: '2024' },
+    { src: '/images/projects/газон-с-поливом.png', category: 'beautification', title: 'Газон с поливом', year: '2024' },
   ];
 
   const filters = [

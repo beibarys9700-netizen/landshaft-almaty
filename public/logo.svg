@@ -1,37 +1,42 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
-  <!-- House outline -->
-  <path d="M200 30 L320 130 L320 200 L80 200 L80 130 Z" 
-        stroke="#1a5c2e" stroke-width="8" fill="none" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <!-- Green circle background -->
+  <circle cx="200" cy="200" r="180" fill="#1a7a3a"/>
   
-  <!-- Roof peak detail -->
-  <path d="M200 30 L230 60 L170 60 Z" 
-        stroke="#1a5c2e" stroke-width="6" fill="none" stroke-linejoin="round"/>
+  <!-- White inner circle border -->
+  <circle cx="200" cy="200" r="165" fill="none" stroke="white" stroke-width="2"/>
   
-  <!-- Grass/plants inside house -->
-  <g fill="#1a5c2e">
-    <!-- Left grass -->
-    <path d="M120 200 L125 140 L130 200 Z"/>
-    <path d="M135 200 L145 120 L155 200 Z"/>
-    <path d="M155 200 L160 150 L165 200 Z"/>
-    
-    <!-- Center grass -->
-    <path d="M175 200 L185 100 L195 200 Z"/>
-    <path d="M200 200 L200 90 L205 200 Z"/>
-    <path d="M210 200 L215 100 L225 200 Z"/>
-    
-    <!-- Right grass -->
-    <path d="M235 200 L240 130 L245 200 Z"/>
-    <path d="M250 200 L260 110 L270 200 Z"/>
-    <path d="M270 200 L275 145 L280 200 Z"/>
+  <!-- Curved text "ALMATY LANDSCAPING" -->
+  <defs>
+    <path id="topArc" d="M 80 200 A 120 120 0 0 1 320 200"/>
+    <path id="bottomArc" d="M 320 220 A 120 120 0 0 1 80 220"/>
+  </defs>
+  
+  <!-- ALMATY LANDSCAPING text on top arc -->
+  <text font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="white" letter-spacing="4">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">ALMATY LANDSCAPING</textPath>
+  </text>
+  
+  <!-- EV letters in center -->
+  <text x="200" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="90" font-weight="bold" fill="white">EV</text>
+  
+  <!-- Decorative dots on sides -->
+  <circle cx="65" cy="200" r="4" fill="white"/>
+  <circle cx="335" cy="200" r="4" fill="white"/>
+  
+  <!-- Leaves at bottom -->
+  <g transform="translate(200, 320)">
+    <!-- Left leaf -->
+    <path d="M-60,0 Q-40,-30 -10,-15 Q-30,-5 -60,0Z" fill="#4CAF50"/>
+    <path d="M-45,5 Q-25,-25 5,-10 Q-15,0 -45,5Z" fill="#66BB6A"/>
+    <!-- Center leaf -->
+    <path d="M-15,10 Q5,-25 25,0 Q10,5 -15,10Z" fill="#4CAF50"/>
+    <path d="M5,10 Q25,-20 45,5 Q30,10 5,10Z" fill="#66BB6A"/>
+    <!-- Right leaf -->
+    <path d="M30,5 Q50,-25 75,0 Q55,5 30,5Z" fill="#4CAF50"/>
+    <path d="M45,0 Q65,-30 85,5 Q65,10 45,0Z" fill="#66BB6A"/>
   </g>
   
-  <!-- Main text -->
-  <text x="200" y="250" text-anchor="middle" 
-        font-family="Arial, sans-serif" font-size="32" font-weight="bold" 
-        fill="#333333" letter-spacing="2">АЛМАТЫ ОЗЕЛЕНЕНИЕ</text>
-  
-  <!-- Subtitle -->
-  <text x="200" y="280" text-anchor="middle" 
-        font-family="Arial, sans-serif" font-size="16" 
-        fill="#666666" letter-spacing="4">ЛАНДШАФТНЫЙ ДИЗАЙН</text>
+  <!-- Small decorative dots -->
+  <circle cx="50" cy="200" r="3" fill="white"/>
+  <circle cx="350" cy="200" r="3" fill="white"/>
 </svg>

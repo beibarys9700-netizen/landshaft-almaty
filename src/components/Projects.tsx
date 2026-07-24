@@ -6,40 +6,46 @@ export function Projects() {
 
   const projects = [
     {
-      image: '/images/projects/горный дом.png',
-      title: 'Горный дом',
+      image: '/images/projects/двор-с-гацоном.png',
+      title: 'Двор с газоном',
       year: '2024',
-      subtitle: 'landshaft',
+      subtitle: 'ландшафт',
     },
     {
-      image: '/images/projects/dom-rayta.jpg',
-      title: 'Дом Райта',
-      year: '2023',
-      subtitle: 'landshaft',
-    },
-    {
-      image: '/images/projects/добрыня.png',
-      title: 'Добрыня',
+      image: '/images/projects/топиарные-кустарники.png',
+      title: 'Топиарные кустарники',
       year: '2024',
-      subtitle: 'landshaft',
+      subtitle: 'озеленение',
     },
     {
-      image: '/images/projects/сад камней.png',
-      title: 'Сад камней',
+      image: '/images/projects/сад-с-дорожкой.png',
+      title: 'Сад с дорожкой',
       year: '2024',
-      subtitle: 'landshaft',
+      subtitle: 'благоустройство',
     },
     {
-      image: '/images/projects/modern-uchastok.jpg',
-      title: 'Современный участок',
-      year: '2023',
-      subtitle: 'landshaft',
-    },
-    {
-      image: '/images/projects/tsvetushchiy-sad.jpg',
-      title: 'Цветущий сад',
+      image: '/images/projects/двор-с-бассейном.png',
+      title: 'Двор с бассейном',
       year: '2024',
-      subtitle: 'result',
+      subtitle: 'ландшафт',
+    },
+    {
+      image: '/images/projects/дорожка-через-газон.png',
+      title: 'Дорожка через газон',
+      year: '2024',
+      subtitle: 'озеленение',
+    },
+    {
+      image: '/images/projects/розы-и-лаванда.png',
+      title: 'Розы и лаванда',
+      year: '2024',
+      subtitle: 'посадки',
+    },
+    {
+      image: '/images/projects/газон-с-поливом.png',
+      title: 'Газон с поливом',
+      year: '2024',
+      subtitle: 'автополив',
     },
   ];
 

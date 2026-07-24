@@ -13,7 +13,7 @@ export function AboutSection() {
           <FadeLeft>
             <div className="relative">
               <img
-                src="/images/projects/modern-uchastok.jpg"
+                src="/images/projects/газон-с-поливом.png"
                 alt={t.about.imageAlt}
                 className="w-full h-[280px] sm:h-[400px] lg:h-[500px] object-cover rounded-lg"
               />
